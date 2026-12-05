@@ -1,0 +1,7 @@
+shim-test-results.txt
+
+# Ignore zip files
+*.zip
+
+# Ignore macOS system files
+.DS_Store
